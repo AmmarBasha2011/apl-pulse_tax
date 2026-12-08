@@ -1,0 +1,20 @@
+{
+  "name": "pulse_tax",
+  "package": "pulse-tax",
+  "version": "1.0.0",
+  "title": "مكتبة pulse_tax — مكتبة pulse_tax للغة APL للغة APL",
+  "description": "مكتبة pulse_tax للغة APL. كلمات عربية للغة APL تلف حزمة pulse_tax.",
+  "entry": "pulse_tax_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pulse-tax"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pulse_tax"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pulse_tax"
+}
